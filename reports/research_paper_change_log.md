@@ -49,3 +49,13 @@
 - Documented the 610-run popularity-supported subset.
 - Added and passed 15 total project tests.
 
+## 2026-12-31 - Milestone 5
+
+- Added a transparent three-component Fandom Intensity Proxy Score.
+- Documented re-entry, popularity and rank-recovery normalization.
+- Added the fandom intensity leaderboard for 537 normalized songs.
+- Added Album Comeback Advantage Index with a verified +21.592% result.
+- Added single/album and explicit/clean momentum summaries.
+- Added duration-band rank observations.
+- Added and passed 18 total project tests.
+

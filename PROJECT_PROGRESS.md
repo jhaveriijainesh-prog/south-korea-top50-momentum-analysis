@@ -345,3 +345,70 @@
 - STOP after Milestone 4 verification.
 - Wait for `NEXT MILESTONE`.
 
+## Milestone 5 - Content Attribute and Fandom Proxy Analysis
+
+- **Status:** Completed
+- **Start date:** 2026-12-31
+- **Completion date:** 2026-12-31
+- **Objective:** Compare content attributes and build the transparent Fandom Intensity Proxy and Album Comeback Advantage Index.
+
+### Tasks
+
+- [x] Compare single and album-track comeback strength
+- [x] Investigate album size and resurgence intensity
+- [x] Analyze duration versus momentum
+- [x] Compare explicit and clean content
+- [x] Develop the Fandom Intensity Proxy Score
+- [x] Build the Album Comeback Advantage Index
+- [x] Generate the fandom intensity leaderboard
+- [x] Validate calculations and rank ordering
+- [x] Interpret results within synthetic-data limitations
+
+### Verified Results
+
+- Fandom proxy leaderboard contains 537 normalized songs
+- Top proxy score: 41.132 for Our Blues, Our Life
+- Album re-entry mean momentum: 5.853
+- Single re-entry mean momentum: 4.814
+- Album Comeback Advantage Index: +21.592%
+- Album explicit re-entry subgroup: 5 runs
+- Single explicit re-entry subgroup: 38 runs
+
+### Files Created or Modified
+
+- `src/analysis/proxy.py`
+- `scripts/run_milestone5.py`
+- `tests/test_milestone5_proxy.py`
+- `outputs/tables/fandom_intensity_leaderboard.csv`
+- `outputs/tables/album_comeback_advantage.csv`
+- `outputs/tables/content_attribute_momentum.csv`
+- `outputs/tables/reentry_content_attribute_momentum.csv`
+- `outputs/tables/duration_rank_summary.csv`
+- `outputs/tables/explicit_momentum_summary.csv`
+- `outputs/figures/fandom_intensity_leaderboard.png`
+- `outputs/figures/album_momentum_comparison.png`
+- Research paper Markdown, DOCX, PDF and change log
+
+### Tests
+
+- 18 total tests executed across Milestones 1-5.
+- 18 tests passed.
+
+### Research and Git Status
+
+- Research paper updated with proxy formulas, content comparisons and limitations.
+- Word and PDF exports regenerated and verified.
+- PDF signature verified as a valid `%PDF` file.
+- Milestone 5 commit and push status will be recorded after publication.
+
+### Outstanding Issues
+
+- Proxy metrics estimate chart-based engagement, not real fandom.
+- Album explicit re-entry comparison has a small sample.
+- Song-level album or duration attributes have limited mixed-value cases.
+
+### Next Milestone
+
+- STOP after Milestone 5 verification.
+- Wait for `NEXT MILESTONE`.
+

@@ -284,4 +284,59 @@ Initial-entry and re-entry means describe different chart-run structures and are
 
 Milestone 4 exports `run_momentum_kpis.csv` and `initial_vs_reentry_momentum.csv` in `outputs/tables/`, plus run-level momentum and initial-versus-re-entry charts in `outputs/figures/`.
 
+# 18. Milestone 5 — Content Attributes and Fandom Proxy
+
+## 18.1 Fandom Intensity Proxy Score
+
+The Fandom Intensity Proxy Score is a transparent rank-based index for normalized songs:
+
+`40 × Re-entry-Frequency Score + 30 × Popularity-Sharpness Score + 30 × Rank-Recovery Score`
+
+Each component is min-max normalized from 0 to 100 across 537 normalized songs in the re-entry summary. Re-entry frequency is the verified run count minus the initial run. Popularity sharpness is the mean positive popularity change across supported run observations. Rank recovery is the mean positive rank-recovery speed across runs.
+
+Missing or unsupported popularity values are zero. Missing or no-improvement recovery values are zero. The proxy is not a direct count or measurement of fans and does not establish causation.
+
+## 18.2 Verified Proxy Findings
+
+The top proxy score is 41.132 for "Our Blues, Our Life" by Lim Young Woong. The next values are 38.778 for "Ditto" and 35.479 for "Somebody."
+
+This leaderboard is influenced strongly by re-entry frequency, but songs with sparse re-entries can receive component scores from popularity or rank recovery. Re-entry and proxy ranks should therefore be read separately.
+
+## 18.3 Album Comeback Advantage Index
+
+The Album Comeback Advantage Index is:
+
+`100 × (Mean Album Re-entry Momentum - Mean Single Re-entry Momentum) / abs(Mean Single Re-entry Momentum)`
+
+For verified re-entry runs:
+
+- Album mean momentum: 5.853.
+- Single mean momentum: 4.814.
+- Album comeback advantage index: +21.592%.
+
+This is a descriptive ratio for the synthetic dataset. It is not adjusted for sample size, song identity, album size, timing or popularity.
+
+## 18.4 Content Attribute Findings
+
+Re-entry-run content summaries show:
+
+- Album clean runs: 371, mean momentum 5.928.
+- Album explicit runs: 5, mean momentum 0.346.
+- Single clean runs: 464, mean momentum 4.896.
+- Single explicit runs: 38, mean momentum 3.817.
+
+The explicit album subgroup has only five re-entry runs, so it is not statistically robust and is not used for broad conclusions.
+
+Across explicit-content summary rows, clean records have mean momentum 4.527 and explicit records have mean momentum 4.695. Across row-level duration bands, mean rank is 27.239 below 2.5 minutes, 25.354 for 2.5-3.5 minutes, 25.268 for 3.5-5.0 minutes, and 39.848 at five minutes or longer. The last band is small and should not be generalized.
+
+## 18.5 Album Size, Duration and Explicit-Content Limitations
+
+Album size and duration are available for song-level analysis, but mixed song attributes occur in 55 tracks for `total_tracks` and 36 tracks for duration. The project uses median or consistent first-song metadata during aggregate proxy construction. No inferential significance test is claimed in this milestone.
+
+The synthetic dataset does not measure actual fans. Explicit, album and duration comparisons are associations across unbalanced and repeated observations. They cannot establish why a song returns or succeeds.
+
+## 18.6 Reproducible Outputs
+
+Milestone 5 exports `fandom_intensity_leaderboard.csv`, `album_comeback_advantage.csv`, `content_attribute_momentum.csv`, `reentry_content_attribute_momentum.csv`, `duration_rank_summary.csv`, and `explicit_momentum_summary.csv` in `outputs/tables/`. Leaderboard and album comparison charts are stored in `outputs/figures/`.
+
 
