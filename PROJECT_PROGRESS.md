@@ -265,8 +265,10 @@
 ### Research and Git Status
 
 - Research paper updated with verified re-entry methodology and results.
-- Word and PDF exports will be regenerated and verified before publication.
-- Git commit and push status will be recorded after publication.
+- Word and PDF exports regenerated and verified.
+- PDF signature verified as a valid `%PDF` file.
+- Milestone 3 commit: `10e3c36`.
+- GitHub push verified on `main`.
 
 ### Outstanding Issues
 
