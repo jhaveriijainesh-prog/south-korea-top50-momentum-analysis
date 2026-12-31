@@ -399,7 +399,8 @@
 - Research paper updated with proxy formulas, content comparisons and limitations.
 - Word and PDF exports regenerated and verified.
 - PDF signature verified as a valid `%PDF` file.
-- Milestone 5 commit and push status will be recorded after publication.
+- Milestone 5 commit: `5f939f4`.
+- GitHub push verified on `main`.
 
 ### Outstanding Issues
 
