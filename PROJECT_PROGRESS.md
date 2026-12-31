@@ -201,7 +201,8 @@
 - Research paper updated with verified EDA methodology and observations.
 - Word and PDF exports regenerated and verified.
 - PDF signature verified as a valid `%PDF` file.
-- Milestone 2 commit and push status will be recorded after publication.
+- Milestone 2 commit: `302c96c`.
+- GitHub push verified on `main`.
 
 ### Outstanding Issues
 
