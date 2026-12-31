@@ -1,0 +1,12 @@
+,value
+rows,27750
+observed_dates,555
+unique_normalized_songs,524
+unique_normalized_artists,193
+minimum_date,2024-05-18
+maximum_date,2025-11-27
+mean_position,25.5
+median_position,25.5
+mean_popularity,76.92345945945947
+median_popularity,79.0
+mean_duration_minutes,3.196527488888889

@@ -142,4 +142,46 @@ The cleaned dataset is available at `data/processed/south_korea_top50_cleaned.cs
 
 The cleaning removes repeated records only at the `date + position` level. It does not infer missing chart entries for calendar gaps or invent values for missing observations. Popularity medians in conflicting records are descriptive aggregations, not evidence of a real audience response.
 
+# 15. Milestone 2 — Exploratory Data Analysis
+
+The exploratory analysis is based on 27,750 cleaned observations across 555 observed snapshot dates. It describes dataset coverage and variable distributions; it does not infer re-entry behavior or causal fandom activity.
+
+## 15.1 Coverage and Central Values
+
+- The observed date range is 2024-05-18 to 2025-11-27.
+- The dataset contains 524 unique normalized songs and 193 unique normalized artists.
+- Mean and median rank are both 25.5.
+- Mean popularity is 76.923, while median popularity is 79.0.
+- Mean track duration is 3.197 minutes.
+
+## 15.2 Frequency Findings
+
+The most frequent observed song in the synthetic chart records is "Like Crazy" with 554 chart appearances, a mean rank of 6.681, and a best rank of 1. "London Boy" appears 521 times, followed by "Grain of Sand" with 516 appearances.
+
+Lim Young Woong has the largest observed chart appearance count among artists with 4,796 records. Jimin follows with 4,357 appearances and NewJeans with 2,905.
+
+These frequencies describe presence in the supplied snapshots. They are not proof of commercial success, fandom size or sustained real-world popularity.
+
+## 15.3 Content Attributes
+
+Across rows, album-type records include 17,918 single, 9,831 album, and 1 compilation entry. Explicit-content records include 2,651 explicit and 25,099 clean entries.
+
+In row-level descriptive summaries:
+
+- Single records have a mean rank of 24.508.
+- Album records have a mean rank of 27.309.
+- Explicit records have a mean rank of 17.408.
+- Clean records have a mean rank of 26.355.
+- Explicit records have mean popularity 83.143 versus 76.267 for clean records.
+
+These are unadjusted differences across observations and must not be interpreted as causal effects.
+
+## 15.4 Distribution and Relationship Output
+
+EDA charts and tables are available in `outputs/figures/` and `outputs/tables/`. A duration-rank scatterplot is included, but no re-entry or momentum adjustment has been applied. Correlations in the cleaned row-level dataset are descriptive and will be re-evaluated only if later milestones require event-level or song-level analysis.
+
+## 15.5 Milestone 2 Limitations
+
+EDA frequencies count observations rather than unique chart periods. A song appearing on 554 snapshots is not necessarily continuously present or continuously popular. Missing calendar dates are gaps in the snapshot series, not zero appearances. Album, explicit, duration and popularity comparisons are subject to unequal representation and repeated observations for the same songs.
+
 

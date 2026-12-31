@@ -20,3 +20,12 @@
 - Added processed data, quality reports and a daily snapshot completeness figure.
 - Added and passed six focused ingestion and cleaning tests.
 
+## 2026-12-31 - Milestone 2
+
+- Added reusable exploratory dataset summaries, entity rankings and content summaries.
+- Documented 27,750-record, 555-date and 524-song coverage.
+- Recorded observed top-song and top-artist frequencies.
+- Added rank, popularity, album-type, explicit-content, duration and correlation visualizations.
+- Added and passed three focused EDA tests.
+- Explicitly retained limitations that frequencies are observation counts and comparisons are unadjusted.
+

@@ -6,4 +6,5 @@
 - Recorded initial data inventory and quality findings.
 - Created initial research-paper source and export deliverables.
 - Added and verified Milestone 1 ingestion, cleaning and data-quality outputs.
+- Added Milestone 2 exploratory analysis, tables and visualizations.
 

@@ -141,3 +141,75 @@
 - STOP after Milestone 1 verification.
 - Wait for `NEXT MILESTONE`.
 
+## Milestone 2 - Exploratory Data Analysis
+
+- **Status:** Completed
+- **Start date:** 2026-12-31
+- **Completion date:** 2026-12-31
+- **Objective:** Analyse cleaned coverage and distributions, and generate evidence-based EDA charts and tables.
+
+### Tasks
+
+- [x] Analyse cleaned dataset coverage
+- [x] Analyse daily chart distribution
+- [x] Study song and artist frequencies
+- [x] Examine popularity distribution
+- [x] Examine rank distribution
+- [x] Analyse album type
+- [x] Analyse explicit versus clean content
+- [x] Analyse song duration
+- [x] Explore relationships between variables
+- [x] Generate professional EDA charts
+- [x] Document observed findings without unsupported claims
+
+### Verified Results
+
+- 27,750 cleaned observations across 555 observed dates
+- 524 unique normalized songs and 193 unique normalized artists
+- Mean rank: 25.5; median rank: 25.5
+- Mean popularity: 76.923; median popularity: 79.0
+- Mean duration: 3.197 minutes
+- Like Crazy: 554 chart appearances
+- Lim Young Woong: 4,796 artist chart appearances
+- Unadjusted explicit-record mean rank: 17.408; clean-record mean rank: 26.355
+
+### Files Created or Modified
+
+- `src/analysis/eda.py`
+- `scripts/run_milestone2.py`
+- `tests/test_milestone2_eda.py`
+- `outputs/figures/top_songs_eda.png`
+- `outputs/figures/top_artists_eda.png`
+- `outputs/figures/rank_popularity_distributions.png`
+- `outputs/figures/content_attribute_eda.png`
+- `outputs/figures/duration_rank_relationship.png`
+- `outputs/figures/numeric_correlations.png`
+- `outputs/tables/milestone2_dataset_summary.csv`
+- `outputs/tables/top_songs_eda.csv`
+- `outputs/tables/top_artists_eda.csv`
+- `outputs/tables/content_attribute_summary.csv`
+- `outputs/tables/numeric_correlations.csv`
+- Research paper Markdown, DOCX, PDF and change log
+
+### Tests
+
+- 9 total tests executed across Milestone 1 and Milestone 2.
+- 9 tests passed.
+
+### Research and Git Status
+
+- Research paper updated with verified EDA methodology and observations.
+- Word and PDF exports regenerated and verified.
+- PDF signature verified as a valid `%PDF` file.
+- Milestone 2 commit and push status will be recorded after publication.
+
+### Outstanding Issues
+
+- No chart re-entry detection is implemented yet.
+- EDA frequencies remain observation counts, not event periods.
+
+### Next Milestone
+
+- STOP after Milestone 2 verification.
+- Wait for `NEXT MILESTONE`.
+
