@@ -1,93 +1,73 @@
 # South Korea Top 50 Comeback Momentum Analysis
 
-A synthetic-data data science project examining chart re-entry, comeback momentum, sustainability, content attributes, and an estimated fandom engagement proxy across the South Korea Top 50 playlist.
+Interactive data science portfolio project for synthetic South Korea Top 50 playlist analysis.
 
-> **Synthetic-data notice:** The supplied dataset is simulated. Results describe patterns in this synthetic dataset and must not be presented as verified real-world K-pop market behavior.
+> **Synthetic-data notice:** The supplied dataset is simulated. All findings describe synthetic chart patterns and must not be presented as verified real-world K-pop market behavior or direct fandom measurement.
 
-## Workspace Status
+## HR Project Summary
 
-Milestone 0 establishes the workspace and dataset baseline. The project follows milestone-by-milestone implementation.
+This project examines:
 
-## Milestone 1 Status
+- Chart re-entry and repeated comeback runs
+- Rank recovery, retention and momentum
+- Single versus album content
+- Explicit versus clean content
+- Estimated fandom engagement through a transparent proxy
 
-Data loading and cleaning are implemented. The cleaned dataset and quality report are available in `data/processed/`, with a snapshot completeness chart in `outputs/figures/`.
+## Key Deliverables
 
-## Project Structure
+| Deliverable | Link |
+|---|---|
+| Interactive dashboard | [Run locally](#run-the-dashboard) |
+| Executive summary PDF | [reports/executive_summary.pdf](reports/executive_summary.pdf) |
+| Research paper PDF | [reports/research_paper.pdf](reports/research_paper.pdf) |
+| Research paper DOCX | [reports/research_paper.docx](reports/research_paper.docx) |
+| Synthetic raw dataset | [data/raw/Atlantic_South_Korea.csv](data/raw/Atlantic_South_Korea.csv) |
+| Cleaned dataset | [data/processed/south_korea_top50_cleaned.csv](data/processed/south_korea_top50_cleaned.csv) |
+| Final HR handover | [reports/FINAL_HANDOVER.md](reports/FINAL_HANDOVER.md) |
 
-```text
-app/
-data/
-  raw/
-  processed/
-notebooks/
-src/
-  data/
-  features/
-  analysis/
-  visualization/
-reports/
-outputs/
-  figures/
-  tables/
-tests/
-```
+## Verified Analytical Results
 
-## Dataset
+- 27,750 cleaned observations across 555 observed snapshot dates
+- 1,415 chart runs and 878 re-entry events
+- 231 normalized songs have at least one re-entry
+- Median re-entry gap: 3 calendar days
+- Album re-entry mean momentum: 5.853
+- Single re-entry mean momentum: 4.814
+- Album Comeback Advantage Index: +21.592%
+- Fandom proxy leader: “Our Blues, Our Life,” 41.132
 
-- Source: `data/raw/Atlantic_South_Korea.csv`
-- Records: 27,800
-- Fields: 10
-- Date coverage: 18 May 2024 to 27 November 2025
-- Observed snapshots: 555
-- Known quality exceptions: 16 fully duplicate rows; 20 duplicate song-artist-date-position keys; four missing calendar dates; 554 dates contain 50 entries and one date contains 100
+## Dashboard Features
 
-See `reports/data_inventory.md` for the detailed initial profile.
-
-## Setup
-
-```powershell
-py -m venv .venv
-.venv\Scripts\Activate.ps1
-pip install -r requirements.txt
-```
+- Executive KPIs and coverage overview
+- Chart re-entry timeline and gap analysis
+- Momentum leaders and entry-versus-re-entry comparison
+- Album, explicit-content and duration analysis
+- Fandom intensity proxy leaderboard
+- Data-quality and methodology documentation
+- Date, artist, song, re-entry-count and album-type filters
 
 ## Run the Dashboard
 
 ```powershell
+py -m venv .venv
+.venv\Scripts\Activate.ps1
+py -m pip install -r requirements.txt
 py -m streamlit run app/Home.py
 ```
 
 On Windows, `run_dashboard.bat` can also start the dashboard.
 
-## Quality and Reproducibility
-
-Run all tests:
+## Verify the Project
 
 ```powershell
 py -m pytest -q
-```
-
-Run source-result reconciliation:
-
-```powershell
 py scripts/validate_milestone7.py
 ```
 
-See `QUALITY_CHECKS.md` for complete setup and validation instructions.
+The project has 25 passing automated tests and source/export reconciliation coverage. See [QUALITY_CHECKS.md](QUALITY_CHECKS.md).
 
-## Final Reports
+## Repository Scope
 
-- `reports/research_paper.md`
-- `reports/research_paper.docx`
-- `reports/research_paper.pdf`
-- `reports/executive_summary.md`
-- `reports/executive_summary.pdf`
-
-## Final HR Handover
-
-See `reports/FINAL_HANDOVER.md` for verified repository links, deliverables, testing status and deployment instructions.
-
-## Milestone Tracking
-
-See `PROJECT_PROGRESS.md` and `CHANGELOG.md`.
+The repository includes the synthetic dataset, cleaning and analysis modules, dashboard, tests, analytical exports, figures, research reports and HR handover documentation. It does not contain credentials or live external-data integrations.
 

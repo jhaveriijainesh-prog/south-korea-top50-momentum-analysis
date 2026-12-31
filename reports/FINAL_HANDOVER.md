@@ -15,7 +15,7 @@
 - Public GitHub repository: https://github.com/jhaveriijainesh-prog/south-korea-top50-momentum-analysis
 - Default branch: `main`
 - Repository visibility: public
-- Milestone 8 final commit: `e33b3a2`
+- Final repository: public `main` branch
 
 ## Verified Deliverables
 
