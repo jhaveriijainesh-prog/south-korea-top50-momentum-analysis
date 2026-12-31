@@ -332,7 +332,8 @@
 - Research paper updated with formulas, assumptions and verified results.
 - Word and PDF exports regenerated and verified.
 - PDF signature verified as a valid `%PDF` file.
-- Milestone 4 commit and push status will be recorded after publication.
+- Milestone 4 commit: `5fdf66d`.
+- GitHub push verified on `main`.
 
 ### Outstanding Issues
 
