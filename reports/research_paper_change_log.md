@@ -59,3 +59,13 @@
 - Added duration-band rank observations.
 - Added and passed 18 total project tests.
 
+## 2026-12-31 - Milestone 6
+
+- Added a six-page Streamlit dashboard.
+- Added global date, artist, song, re-entry and album-type filters.
+- Added executive, re-entry, momentum, content, fandom and methodology views.
+- Added synthetic-data disclaimers and proxy limitations.
+- Added dashboard empty-state handling and AppTest coverage.
+- Verified local Streamlit startup and dashboard health.
+- Added and passed 22 total project tests.
+

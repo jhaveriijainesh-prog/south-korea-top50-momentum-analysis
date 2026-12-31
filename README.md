@@ -51,6 +51,14 @@ py -m venv .venv
 pip install -r requirements.txt
 ```
 
+## Run the Dashboard
+
+```powershell
+py -m streamlit run app/Home.py
+```
+
+On Windows, `run_dashboard.bat` can also start the dashboard.
+
 ## Milestone Tracking
 
 See `PROJECT_PROGRESS.md` and `CHANGELOG.md`.

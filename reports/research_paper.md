@@ -339,4 +339,39 @@ The synthetic dataset does not measure actual fans. Explicit, album and duration
 
 Milestone 5 exports `fandom_intensity_leaderboard.csv`, `album_comeback_advantage.csv`, `content_attribute_momentum.csv`, `reentry_content_attribute_momentum.csv`, `duration_rank_summary.csv`, and `explicit_momentum_summary.csv` in `outputs/tables/`. Leaderboard and album comparison charts are stored in `outputs/figures/`.
 
+# 19. Milestone 6 — Streamlit Dashboard
+
+A professional interactive Streamlit dashboard was implemented as a multi-page analytics product. The application uses the cleaned dataset and generated analytical tables as read-only inputs.
+
+## 19.1 Dashboard Modules
+
+The dashboard includes:
+
+1. Executive overview with KPI cards and coverage charts.
+2. Chart re-entry analysis with timelines, frequency and gap distributions.
+3. Comeback momentum with leaderboards and initial-versus-re-entry comparisons.
+4. Content attributes for album type, explicit content and duration.
+5. Fandom intensity proxy leaderboard and ranked table.
+6. Data quality and methodology documentation.
+
+## 19.2 Interactive Filters
+
+The sidebar supports date range, artist, song, re-entry count and album-type filters. Filters update chart observations and relevant proxy and run summaries. Empty filter selections display explicit no-data states rather than unsupported values.
+
+## 19.3 Synthetic-Data UX
+
+The executive overview and methodology page prominently identify the dataset as synthetic. Fandom scores are labeled as estimated engagement proxies and are not presented as actual fan counts or causal findings.
+
+## 19.4 Verification
+
+The dashboard home page passed Streamlit AppTest execution. Local launch was verified through the Streamlit health endpoint at `127.0.0.1:8501`. Four Milestone 6 dashboard tests passed, including date, artist, song, album-type and empty-data behavior.
+
+## 19.5 Run Instructions
+
+The dashboard can be launched with:
+
+`py -m streamlit run app/Home.py`
+
+Windows users can run `run_dashboard.bat`. Streamlit Community Cloud deployment is not claimed unless a public deployed URL is later created and verified.
+
 
