@@ -59,6 +59,22 @@ py -m streamlit run app/Home.py
 
 On Windows, `run_dashboard.bat` can also start the dashboard.
 
+## Quality and Reproducibility
+
+Run all tests:
+
+```powershell
+py -m pytest -q
+```
+
+Run source-result reconciliation:
+
+```powershell
+py scripts/validate_milestone7.py
+```
+
+See `QUALITY_CHECKS.md` for complete setup and validation instructions.
+
 ## Milestone Tracking
 
 See `PROJECT_PROGRESS.md` and `CHANGELOG.md`.

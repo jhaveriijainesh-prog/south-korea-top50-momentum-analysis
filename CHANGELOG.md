@@ -11,4 +11,5 @@
 - Added Milestone 4 comeback momentum and sustainability KPIs.
 - Added Milestone 5 fandom proxy and content attribute analysis.
 - Added Milestone 6 professional Streamlit dashboard and tests.
+- Added Milestone 7 quality assurance, reconciliation and reproducibility checks.
 

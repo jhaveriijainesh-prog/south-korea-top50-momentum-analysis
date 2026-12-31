@@ -374,4 +374,30 @@ The dashboard can be launched with:
 
 Windows users can run `run_dashboard.bat`. Streamlit Community Cloud deployment is not claimed unless a public deployed URL is later created and verified.
 
+# 20. Milestone 7 — Testing, Quality Assurance and Reproducibility
+
+The project QA milestone verifies source reconstruction, analytical exports and automated test coverage.
+
+## 20.1 Automated Tests
+
+The complete suite contains 23 tests covering data loading and cleaning, EDA summaries, re-entry detection, momentum KPIs, proxy calculations, dashboard filters and Streamlit AppTest rendering.
+
+## 20.2 Reconciliation Results
+
+Source reconstruction returned 27,800 raw rows and 27,750 cleaned rows. The cleaned data has 555 observed dates, 50 entries on every observed date, no missing values and valid rank positions.
+
+Recomputed chart runs match the persisted 1,415-run export, recomputed re-entry events match the persisted 878-row export, and recomputed song summaries match the persisted 537-song leaderboard scope.
+
+The persisted fandom leaderboard contains 537 rows. Its top record is "Our Blues, Our Life" with a score of 41.132. The album comeback advantage is +21.592%.
+
+## 20.3 Reproducibility Checks
+
+Required analytical exports were checked for presence. Required Python dependencies are available in the project environment. The `QUALITY_CHECKS.md` file documents test, dashboard and source-result validation commands.
+
+No virtual environment or credentials are committed. The existing Windows `.venv` limitation does not affect the documented `py -m venv` setup instructions.
+
+## 20.4 Dashboard Verification
+
+The Streamlit Home page passed AppTest execution and local server health returned `ok`. Local launch remains verified through `127.0.0.1:8501`.
+
 
