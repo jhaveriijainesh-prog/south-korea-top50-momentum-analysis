@@ -599,7 +599,8 @@
 ### Research and Git Status
 
 - Both publication PDFs generated and verified for PDF signature.
-- Milestone 8 commit and push status will be recorded after publication.
+- Milestone 8 commit: `b9eec1c`.
+- GitHub push verified on `main`.
 
 ### Outstanding Issues
 
