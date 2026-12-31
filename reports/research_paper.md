@@ -1,0 +1,112 @@
+# Comeback Momentum, Chart Re-Entry, and Fandom Intensity Analysis of South Korea Top 50 Playlist
+
+**Synthetic Data Science Research Project**
+
+**Prepared for:** Atlantic Recording Corporation / Unified Mentor
+
+**Initial working version:** 2026-12-31
+
+---
+
+# Abstract
+
+This working research paper documents the design and progressive analysis of a synthetic South Korea Top 50 playlist dataset. The project investigates chart re-entries, comeback momentum, post-comeback sustainability, content attributes, and a transparent proxy for estimated fandom engagement intensity. Milestone 0 establishes the workspace, dataset inventory, validation baseline, project architecture, and research-document workflow. No substantive analytical findings are asserted until later milestones perform and verify the calculations.
+
+**Keywords:** chart re-entry, K-pop, momentum analysis, playlist analytics, fandom proxy, synthetic data, exploratory data analysis
+
+# 1. Introduction
+
+The project examines repeated momentum bursts rather than chart longevity alone. It focuses on whether songs leave and subsequently re-enter the South Korea Top 50, how rankings move after re-entry, and whether content characteristics are associated with comeback behavior in the supplied synthetic dataset.
+
+# 2. Background and Context
+
+The project brief identifies comeback cycles, fan-driven engagement, repeated re-entry, and promotional events as relevant analytical concepts. These concepts cannot be causally attributed from the available data. The repository therefore separates direct observations from proxies and external interpretation.
+
+# 3. Problem Statement
+
+The project seeks to determine, using observable data:
+
+1. Which songs experience chart re-entries.
+2. How comeback momentum differs from first-entry behavior.
+3. How long momentum persists after re-entry.
+4. Whether singles or album tracks show different comeback behavior.
+5. How explicit content relates to momentum measures.
+
+# 4. Project Objectives
+
+Milestone 0 establishes a reproducible baseline before analysis. Subsequent milestones will add cleaning, exploratory analysis, re-entry detection, momentum calculations, content analysis, the Streamlit dashboard, testing, and final reporting.
+
+# 5. Scope and Synthetic Dataset Disclaimer
+
+The supplied CSV is synthetic. It is not evidence of actual private customer activity or real-world K-pop behavior. All results must be described as observations within the synthetic dataset. The project does not claim direct fandom counts or causal fandom activity.
+
+# 6. Initial Dataset Description
+
+The source file is `data/raw/Atlantic_South_Korea.csv`. It contains 27,800 records and 10 fields:
+
+- `date`
+- `position`
+- `song`
+- `artist`
+- `popularity`
+- `duration_ms`
+- `album_type`
+- `total_tracks`
+- `is_explicit`
+- `album_cover_url`
+
+# 7. Initial Data Validation
+
+The initial profile found no missing values and no invalid rank positions. Dates parse as `DD-MM-YYYY`, span 2024-05-18 through 2025-11-27, and 555 unique snapshot dates are present.
+
+## 7.1 Snapshot Completeness
+
+Four calendar dates are absent from the 558-day span: 2025-03-14, 2025-03-25, 2025-07-11, and 2025-08-13. Of the 555 observed dates, 554 contain exactly 50 rows. One date, 2025-03-01, contains 100 rows.
+
+## 7.2 Duplicate Records
+
+The raw file contains 16 fully duplicate rows and 20 duplicate `date + position + song + artist` keys. These duplicates must be addressed explicitly in Milestone 1 so that re-entry detection is not inflated. Raw data remains unchanged.
+
+# 8. Initial Dataset Characteristics
+
+- 527 unique songs
+- 194 unique artists
+- Popularity range: 0 to 100
+- 17,950 single rows
+- 9,849 album rows
+- 1 compilation row
+- 2,655 explicit rows
+- 25,145 clean rows
+- Duration range: approximately 0.604 to 9.129 minutes
+
+# 9. Project Architecture
+
+The implementation will use separate directories for raw and processed data, reusable source modules, tests, dashboards, reports, notebooks, and generated outputs. Analytical calculations will be kept separate from presentation code. Configuration and relative paths will support execution outside the original Windows workspace.
+
+# 10. Methodology Roadmap
+
+Later milestones will define and implement:
+
+1. Data loading, cleaning and quality reporting.
+2. Exploratory data analysis.
+3. Chart exit and re-entry detection.
+4. Momentum spike and sustainability KPIs.
+5. Content and fandom proxy analysis.
+6. Streamlit dashboard modules.
+7. Testing and reproducibility.
+8. Consolidated final reporting.
+
+No momentum, re-entry or fandom-intensity results are claimed in this initial version.
+
+# 11. Limitations
+
+The initial inventory cannot establish whether missing snapshots are complete chart exits or simply unavailable observations. The 2025-03-01 excess rows require duplicate validation before any chart count is used. Album-cover URLs are available but are not required for the analytical methodology.
+
+# 12. References
+
+No external references are cited in this initial baseline. External references may be added in later revisions only when they support a substantive methodological or contextual statement.
+
+# 13. Appendix A: Milestone 0 Quality Inventory
+
+The initial profile was generated from the supplied CSV using Pandas. Dates were validated using the documented `DD-MM-YYYY` format. Snapshot counts were grouped by the raw date value. Duplicate counts include exact-row duplicates and duplicate chart-key combinations. The raw dataset was not modified.
+
