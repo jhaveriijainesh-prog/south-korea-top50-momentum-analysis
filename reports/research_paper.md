@@ -219,4 +219,69 @@ An absence on a later observed snapshot may reflect a genuine chart exit or miss
 
 Milestone 3 exports `chart_runs.csv`, `chart_reentries.csv`, `song_reentry_summary.csv`, `artist_reentry_summary.csv`, and `reentry_gaps.csv` in `outputs/tables/`. Re-entry visualizations are stored in `outputs/figures/`.
 
+# 17. Milestone 4 — Comeback Momentum and Sustainability
+
+Run-level momentum calculations combine observed chart rank movement with popularity measurements available in the cleaned dataset.
+
+## 17.1 KPI Definitions
+
+### Rank Jump
+
+`Rank Jump = Entry Rank - Peak Rank`
+
+Because rank 1 is best, a positive value indicates the song reached a better rank after entry. It uses the entry rank and minimum position in the run.
+
+### Peak Rank
+
+Peak rank is the minimum numerical `position` observed during the chart run. A lower value is better.
+
+### Rank Recovery Speed
+
+`Rank Recovery Speed = Rank Jump / Days to Peak`
+
+It is set to zero when no rank improvement occurs or the peak occurs on the entry date. It uses observed entry and peak dates.
+
+### Post-Comeback Retention
+
+Post-comeback retention is the number of observed Top 50 rows from the run entry through its observed exit or the end of the dataset. It is an observed-snapshot count, not a guarantee of continuous daily presence.
+
+### Rank Decay Speed
+
+Rank decay speed is the linear slope of rank position over observations after the first peak. Positive values indicate worsening ranks, while negative values indicate continued improvement. Runs with fewer than two post-peak observations receive zero.
+
+### Post-Peak Rank Volatility
+
+Volatility is the population standard deviation of rank positions after the first peak.
+
+### Momentum Spike Score
+
+The formula is:
+
+`Momentum Spike Score = 0.70 × Rank-Jump Score + 0.30 × Popularity-Spike Score`
+
+The rank-jump score is `100 × Rank Jump / 49`, clipped to 0-100. The popularity-spike score is `100 × positive(Peak Popularity - Entry Popularity) / 100` only when at least two popularity values vary within the run. If popularity is static or unavailable, the popularity component is zero.
+
+This score is run-level and descriptive. It does not infer causality or direct fandom activity.
+
+## 17.2 Verified Results
+
+- Momentum calculations covered 1,415 chart runs.
+- 537 runs are initial entries and 878 are re-entry runs.
+- 610 runs have supported popularity variation; 805 runs use the rank-only component.
+- Mean momentum spike score: 8.788 for initial entries and 5.259 for re-entry runs.
+- Median momentum spike score: 0 for both entry types.
+- Mean rank jump: 4.823 for initial entries and 3.637 for re-entries.
+- Mean post-peak retention: 30.020 observed days for initial entries and 5.753 observed days for re-entries.
+- Mean rank decay slope: 1.096 for initial entries and 0.308 for re-entries.
+
+The highest Momentum Spike Score observed was 81.071 for "Love Lee" by AKMU in run 1.
+
+## 17.3 Interpretation and Limitations
+
+Initial-entry and re-entry means describe different chart-run structures and are not adjusted for entry timing, song count or exposure window. The rank-only peak position may already equal the entry position, producing a zero rank jump. Popularity is static for many runs or may vary independently of chart recovery. Missing snapshot dates prevent exact continuous-retention claims. Censored runs remain in the chart at the end of the observed period and do not receive a confirmed exit date.
+
+## 17.4 Reproducible Outputs
+
+Milestone 4 exports `run_momentum_kpis.csv` and `initial_vs_reentry_momentum.csv` in `outputs/tables/`, plus run-level momentum and initial-versus-re-entry charts in `outputs/figures/`.
+
 

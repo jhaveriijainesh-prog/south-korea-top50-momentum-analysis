@@ -280,3 +280,67 @@
 - STOP after Milestone 3 verification.
 - Wait for `NEXT MILESTONE`.
 
+## Milestone 4 - Comeback Momentum and Sustainability
+
+- **Status:** Completed
+- **Start date:** 2026-12-31
+- **Completion date:** 2026-12-31
+- **Objective:** Calculate run-level rank jump, peak rank, popularity change, retention, recovery and volatility KPIs.
+
+### Tasks
+
+- [x] Develop rank jump calculations
+- [x] Calculate peak rank after entry or re-entry
+- [x] Measure popularity changes where historical variation supports it
+- [x] Develop the Momentum Spike Score
+- [x] Calculate post-comeback observed retention
+- [x] Calculate post-peak rank decay
+- [x] Evaluate post-surge stability and volatility
+- [x] Calculate rank recovery speed
+- [x] Compare initial entries and re-entries
+- [x] Validate KPI calculations
+
+### Verified Results
+
+- 1,415 momentum run records
+- 537 initial-entry runs and 878 re-entry runs
+- 610 runs with supported popularity variation
+- Mean initial-entry momentum score: 8.788
+- Mean re-entry momentum score: 5.259
+- Highest verified score: 81.071 for Love Lee by AKMU
+- Mean initial-entry post-peak retention: 30.020 observed days
+- Mean re-entry post-peak retention: 5.753 observed days
+
+### Files Created or Modified
+
+- `src/analysis/momentum.py`
+- `scripts/run_milestone4.py`
+- `tests/test_milestone4_momentum.py`
+- `outputs/tables/run_momentum_kpis.csv`
+- `outputs/tables/initial_vs_reentry_momentum.csv`
+- `outputs/figures/top_momentum_spikes.png`
+- `outputs/figures/initial_vs_reentry_momentum.png`
+- Research paper Markdown, DOCX, PDF and change log
+
+### Tests
+
+- 15 total tests executed across Milestones 1-4.
+- 15 tests passed.
+
+### Research and Git Status
+
+- Research paper updated with formulas, assumptions and verified results.
+- Word and PDF exports regenerated and verified.
+- PDF signature verified as a valid `%PDF` file.
+- Milestone 4 commit and push status will be recorded after publication.
+
+### Outstanding Issues
+
+- Popularity support is run-dependent and static runs receive no popularity increment.
+- Retention is measured in observed chart rows/snapshots, not guaranteed continuous calendar days.
+
+### Next Milestone
+
+- STOP after Milestone 4 verification.
+- Wait for `NEXT MILESTONE`.
+

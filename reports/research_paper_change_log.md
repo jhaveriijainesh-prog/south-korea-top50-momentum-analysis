@@ -39,3 +39,13 @@
 - Corrected normalized identifier grouping to merge display-title variants.
 - Added and passed 12 total project tests.
 
+## 2026-12-31 - Milestone 4
+
+- Added run-level rank jump, peak rank, rank recovery and rank decay calculations.
+- Added post-peak retention and rank-volatility metrics.
+- Added a transparent Momentum Spike Score with rank and supported popularity components.
+- Calculated metrics for 1,415 chart runs.
+- Compared 537 initial-entry runs with 878 re-entry runs.
+- Documented the 610-run popularity-supported subset.
+- Added and passed 15 total project tests.
+
