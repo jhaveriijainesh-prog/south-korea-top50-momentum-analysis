@@ -214,3 +214,67 @@
 - STOP after Milestone 2 verification.
 - Wait for `NEXT MILESTONE`.
 
+## Milestone 3 - Chart Re-Entry Detection
+
+- **Status:** Completed
+- **Start date:** 2026-12-31
+- **Completion date:** 2026-12-31
+- **Objective:** Detect initial entries, chart exits and subsequent re-entries using normalized song-artist identities and observed snapshots.
+
+### Tasks
+
+- [x] Develop normalized song-artist identification logic
+- [x] Identify initial entries
+- [x] Identify observed chart exits
+- [x] Detect subsequent re-entries
+- [x] Calculate re-entry frequency
+- [x] Calculate gaps between chart appearances
+- [x] Identify songs with repeated comebacks
+- [x] Generate song-level and artist-level summaries
+- [x] Validate detection with focused test cases
+- [x] Add automated tests
+
+### Verified Results
+
+- 1,415 chart runs
+- 878 re-entry events
+- 231 songs with at least one re-entry
+- Median re-entry gap: 3 calendar days
+- Mean re-entry gap: 10.295 calendar days
+- Top song: Our Blues, Our Life, with 28 re-entries
+
+### Files Created or Modified
+
+- `src/analysis/reentry.py`
+- `scripts/run_milestone3.py`
+- `tests/test_milestone3_reentry.py`
+- `outputs/tables/chart_runs.csv`
+- `outputs/tables/chart_reentries.csv`
+- `outputs/tables/song_reentry_summary.csv`
+- `outputs/tables/artist_reentry_summary.csv`
+- `outputs/tables/reentry_gaps.csv`
+- `outputs/figures/top_reentry_songs.png`
+- `outputs/figures/reentry_gap_distribution.png`
+- Research paper Markdown, DOCX, PDF and change log
+
+### Tests
+
+- 12 total tests executed across Milestones 1-3.
+- 12 tests passed.
+
+### Research and Git Status
+
+- Research paper updated with verified re-entry methodology and results.
+- Word and PDF exports will be regenerated and verified before publication.
+- Git commit and push status will be recorded after publication.
+
+### Outstanding Issues
+
+- Re-entry gaps are calendar differences between observed exits and later observed entries.
+- Missing calendar dates remain excluded rather than backfilled.
+
+### Next Milestone
+
+- STOP after Milestone 3 verification.
+- Wait for `NEXT MILESTONE`.
+

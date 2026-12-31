@@ -184,4 +184,39 @@ EDA charts and tables are available in `outputs/figures/` and `outputs/tables/`.
 
 EDA frequencies count observations rather than unique chart periods. A song appearing on 554 snapshots is not necessarily continuously present or continuously popular. Missing calendar dates are gaps in the snapshot series, not zero appearances. Album, explicit, duration and popularity comparisons are subject to unequal representation and repeated observations for the same songs.
 
+# 16. Milestone 3 — Chart Re-Entry Detection
+
+Chart runs were detected using normalized `song + artist` identifiers over the set of 555 observed snapshot dates.
+
+## 16.1 Re-Entry Rules
+
+- The first observed continuous presence is the initial chart entry.
+- A run ends when the song-artist pair is absent on a later observed snapshot.
+- A later observed presence after at least one absent observed snapshot is a re-entry.
+- Missing calendar dates are excluded from the presence sequence and are not treated as exits.
+- The first display title for a normalized song-artist pair is retained as presentation metadata.
+- Songs present at the end of the observed period do not receive a confirmed exit date.
+
+## 16.2 Verified Results
+
+- Chart runs detected: 1,415.
+- Re-entry events detected: 878.
+- Songs with at least one re-entry: 231.
+- Mean re-entry gap: 10.295 calendar days.
+- Median re-entry gap: 3 calendar days.
+- Minimum valid re-entry gap: 2 calendar days.
+- Maximum re-entry gap: 508 calendar days.
+
+The song with the highest detected re-entry count is "Our Blues, Our Life" with 28 re-entries. "Ditto" follows with 26 re-entries, and "A bientot" with 22.
+
+At artist level, Lim Young Woong has 159 re-entry events across 23 songs, Jimin has 120 across 24 songs, and NewJeans has 113 across 21 songs.
+
+## 16.3 Re-Entry Limitations
+
+An absence on a later observed snapshot may reflect a genuine chart exit or missing non-snapshot data, but this analysis defines exit as absence on a known observed snapshot. The 558-day calendar includes four missing dates that are not used to create exits or re-entry intervals. Re-entry counts therefore describe observed sequence behavior in this synthetic dataset, not verified real-world fan activation or causal comeback behavior.
+
+## 16.4 Reproducible Outputs
+
+Milestone 3 exports `chart_runs.csv`, `chart_reentries.csv`, `song_reentry_summary.csv`, `artist_reentry_summary.csv`, and `reentry_gaps.csv` in `outputs/tables/`. Re-entry visualizations are stored in `outputs/figures/`.
+
 

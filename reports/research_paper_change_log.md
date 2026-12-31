@@ -29,3 +29,13 @@
 - Added and passed three focused EDA tests.
 - Explicitly retained limitations that frequencies are observation counts and comparisons are unadjusted.
 
+## 2026-12-31 - Milestone 3
+
+- Added normalized song-artist chart run and re-entry detection.
+- Documented observed-snapshot exit and re-entry rules.
+- Verified 1,415 chart runs and 878 re-entry events across 231 songs.
+- Added song, artist and re-entry-gap summaries.
+- Recorded median re-entry gap of 3 days and mean gap of 10.295 days.
+- Corrected normalized identifier grouping to merge display-title variants.
+- Added and passed 12 total project tests.
+
