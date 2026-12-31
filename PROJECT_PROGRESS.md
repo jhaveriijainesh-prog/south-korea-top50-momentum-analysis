@@ -126,8 +126,10 @@
 ### Research and Git Status
 
 - Research paper Markdown updated with Milestone 1 methodology and verified results.
-- Word and PDF exports will be regenerated and verified before the milestone push.
-- Git commit and push status will be recorded after publication.
+- Word and PDF exports regenerated and verified.
+- PDF signature verified as a valid `%PDF` file.
+- Milestone 1 commit: `13b6a13`.
+- GitHub push verified on `main`.
 
 ### Outstanding Issues
 
