@@ -9,3 +9,14 @@
 - Documented duplicate, popularity, album-type and explicit-content profiles.
 - Added no analytical findings not supported by the observed raw data.
 
+## 2026-12-31 - Milestone 1
+
+- Added reusable raw CSV ingestion and data-cleaning modules.
+- Documented exact-duplicate and chart-position duplicate removal.
+- Recorded 16 exact duplicate rows and 34 date-position duplicate rows removed.
+- Verified 27,750 cleaned records across 555 observed snapshot dates.
+- Verified no cleaned date has fewer or more than 50 entries.
+- Retained four missing calendar dates without backfilling.
+- Added processed data, quality reports and a daily snapshot completeness figure.
+- Added and passed six focused ingestion and cleaning tests.
+

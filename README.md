@@ -8,6 +8,10 @@ A synthetic-data data science project examining chart re-entry, comeback momentu
 
 Milestone 0 establishes the workspace and dataset baseline. The project follows milestone-by-milestone implementation.
 
+## Milestone 1 Status
+
+Data loading and cleaning are implemented. The cleaned dataset and quality report are available in `data/processed/`, with a snapshot completeness chart in `outputs/figures/`.
+
 ## Project Structure
 
 ```text

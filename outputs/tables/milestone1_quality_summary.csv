@@ -1,0 +1,6 @@
+metric,value
+Raw rows,27800
+Cleaned rows,27750
+Exact duplicates removed,16
+Chart-key duplicates removed,34
+Missing calendar dates,4

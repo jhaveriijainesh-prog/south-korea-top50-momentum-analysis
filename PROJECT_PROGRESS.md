@@ -68,3 +68,74 @@
 - STOP after Milestone 0 verification.
 - Wait for `NEXT MILESTONE`.
 
+## Milestone 1 - Data Ingestion, Cleaning and Validation
+
+- **Status:** Completed
+- **Start date:** 2026-12-31
+- **Completion date:** 2026-12-31
+- **Objective:** Build reliable loading and cleaning functions, validate snapshot coverage, and produce a cleaned dataset and quality report.
+
+### Tasks
+
+- [x] Build reusable raw CSV loading
+- [x] Inspect and validate actual columns and types
+- [x] Parse and validate dates
+- [x] Validate 50 entries per observed date
+- [x] Detect and remove duplicate records
+- [x] Normalize song and artist identifiers
+- [x] Convert duration to minutes
+- [x] Validate popularity and position ranges
+- [x] Create cleaned CSV in `data/processed/`
+- [x] Generate data-quality summaries and visualization
+- [x] Add focused cleaning tests
+
+### Verified Results
+
+- Initial rows: 27,800
+- Exact duplicate rows removed: 16
+- Date-position duplicate rows removed: 34
+- Final cleaned rows: 27,750
+- Observed snapshot dates: 555
+- Cleaned dates below 50 entries: 0
+- Cleaned dates above 50 entries: 0
+- Missing calendar dates: 2025-03-14, 2025-03-25, 2025-07-11, 2025-08-13
+- Invalid dates: 0
+- Invalid positions: 0
+
+### Files Created or Modified
+
+- `src/data/ingestion.py`
+- `src/data/cleaning.py`
+- `src/data/quality.py`
+- `scripts/run_milestone1.py`
+- `tests/test_milestone1_cleaning.py`
+- `data/processed/south_korea_top50_cleaned.csv`
+- `data/processed/quality/data_quality.json`
+- `data/processed/quality/data_quality.md`
+- `data/processed/quality/entries_per_date.csv`
+- `data/processed/quality/missing_calendar_dates.csv`
+- `outputs/figures/daily_snapshot_completeness.png`
+- `outputs/tables/milestone1_quality_summary.csv`
+- Research paper Markdown, DOCX, PDF, and change log
+
+### Tests
+
+- 6 focused Milestone 1 tests executed.
+- 6 tests passed.
+
+### Research and Git Status
+
+- Research paper Markdown updated with Milestone 1 methodology and verified results.
+- Word and PDF exports will be regenerated and verified before the milestone push.
+- Git commit and push status will be recorded after publication.
+
+### Outstanding Issues
+
+- No analytical milestones have started.
+- Missing calendar dates remain unfilled and will require snapshot-aware re-entry rules in later milestones.
+
+### Next Milestone
+
+- STOP after Milestone 1 verification.
+- Wait for `NEXT MILESTONE`.
+

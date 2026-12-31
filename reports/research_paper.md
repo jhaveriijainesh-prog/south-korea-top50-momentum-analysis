@@ -110,3 +110,36 @@ No external references are cited in this initial baseline. External references m
 
 The initial profile was generated from the supplied CSV using Pandas. Dates were validated using the documented `DD-MM-YYYY` format. Snapshot counts were grouped by the raw date value. Duplicate counts include exact-row duplicates and duplicate chart-key combinations. The raw dataset was not modified.
 
+# 14. Milestone 1 — Data Validation and Preparation
+
+The supplied CSV was loaded through a reusable ingestion function that verifies the required analytical columns. A cleaning pipeline parses dates as `DD-MM-YYYY`, converts text fields to normalized values, converts duration from milliseconds to minutes, validates rank ranges, and preserves the raw source file unchanged.
+
+## 14.1 Cleaning Decisions
+
+- Exact duplicate rows were removed: 16 rows.
+- Duplicate `date + position` chart entries were collapsed: 34 rows, removing the 100-row 2025-03-01 snapshot's excess entries.
+- For conflicting chart-key records, the median popularity was retained and static track attributes were taken from the first normalized record.
+- Missing calendar dates were retained as missing observations and were not backfilled.
+- Invalid dates and positions would be reported and excluded before downstream chart analysis.
+
+## 14.2 Verified Results
+
+- Raw rows: 27,800.
+- Cleaned rows: 27,750.
+- Rows removed: 50.
+- Observed snapshot dates: 555.
+- Dates below 50 entries after cleaning: 0.
+- Dates above 50 entries after cleaning: 0.
+- Missing calendar dates: 2025-03-14, 2025-03-25, 2025-07-11, and 2025-08-13.
+- Invalid dates: 0.
+- Invalid positions: 0.
+- Unique normalized songs: 524.
+- Unique normalized artists: 193.
+
+## 14.3 Reproducibility and Limitations
+
+The cleaned dataset is available at `data/processed/south_korea_top50_cleaned.csv`. Quality outputs are stored in `data/processed/quality/`, and a snapshot completeness chart is stored in `outputs/figures/daily_snapshot_completeness.png`.
+
+The cleaning removes repeated records only at the `date + position` level. It does not infer missing chart entries for calendar gaps or invent values for missing observations. Popularity medians in conflicting records are descriptive aggregations, not evidence of a real audience response.
+
+

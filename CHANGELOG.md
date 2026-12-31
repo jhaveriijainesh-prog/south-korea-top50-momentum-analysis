@@ -5,4 +5,5 @@
 - Added Milestone 0 project initialization and workspace documentation.
 - Recorded initial data inventory and quality findings.
 - Created initial research-paper source and export deliverables.
+- Added and verified Milestone 1 ingestion, cleaning and data-quality outputs.
 
