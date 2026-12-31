@@ -536,7 +536,8 @@
 - Research paper updated with QA and reconciliation evidence.
 - Word and PDF exports regenerated and verified.
 - PDF signature verified as a valid `%PDF` file.
-- Milestone 7 commit and push status will be recorded after publication.
+- Milestone 7 commit: `d17ea1e`.
+- GitHub push verified on `main`.
 
 ### Outstanding Issues
 
