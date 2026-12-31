@@ -13,4 +13,5 @@
 - Added Milestone 6 professional Streamlit dashboard and tests.
 - Added Milestone 7 quality assurance, reconciliation and reproducibility checks.
 - Added Milestone 8 final research paper and executive summary deliverables.
+- Added Milestone 9 repository audit and final HR handover.
 

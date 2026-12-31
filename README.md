@@ -83,6 +83,10 @@ See `QUALITY_CHECKS.md` for complete setup and validation instructions.
 - `reports/executive_summary.md`
 - `reports/executive_summary.pdf`
 
+## Final HR Handover
+
+See `reports/FINAL_HANDOVER.md` for verified repository links, deliverables, testing status and deployment instructions.
+
 ## Milestone Tracking
 
 See `PROJECT_PROGRESS.md` and `CHANGELOG.md`.
