@@ -662,7 +662,8 @@
 
 - Public repository: https://github.com/jhaveriijainesh-prog/south-korea-top50-momentum-analysis
 - Default branch: `main`
-- Final commit and push status will be recorded after publication.
+- Milestone 9 commit: `7daadb9`.
+- GitHub push verified on `main`.
 
 ### Outstanding Issues
 
