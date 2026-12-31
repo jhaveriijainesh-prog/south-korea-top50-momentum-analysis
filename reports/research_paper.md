@@ -400,4 +400,99 @@ No virtual environment or credentials are committed. The existing Windows `.venv
 
 The Streamlit Home page passed AppTest execution and local server health returned `ok`. Local launch remains verified through `127.0.0.1:8501`.
 
+# 21. Consolidated Results and Findings
+
+## 21.1 Dataset Quality
+
+The raw dataset contains 27,800 observations and 10 fields. Cleaning removed 16 exact duplicate rows and 34 date-position duplicate rows, leaving 27,750 cleaned observations across 555 observed snapshot dates. Every observed date contains exactly 50 entries after cleaning. Four calendar dates are absent and were not backfilled.
+
+## 21.2 Re-Entry Behavior
+
+The analysis detected 1,415 chart runs and 878 re-entry events. A total of 231 normalized songs have at least one detected re-entry. The median re-entry gap is 3 calendar days, with a mean gap of 10.295 calendar days. "Our Blues, Our Life" has the highest verified re-entry count with 28 re-entries.
+
+Lim Young Woong leads the artist re-entry summary with 159 re-entry events across 23 songs, followed by Jimin with 120 across 24 songs and NewJeans with 113 across 21 songs.
+
+## 21.3 Momentum and Sustainability
+
+Momentum measures cover 1,415 chart runs: 537 initial entries and 878 re-entry runs. The mean Momentum Spike Score is 8.788 for initial entries and 5.259 for re-entry runs. The highest observed score is 81.071 for "Love Lee" by AKMU.
+
+Popularity variation is supported in 610 runs. Static or unsupported runs receive no popularity component. Initial entries have a mean post-peak observed retention of 30.020 snapshots, versus 5.753 snapshots for re-entry runs. These averages are influenced by run structure and censoring at the end of the dataset.
+
+## 21.4 Content Attributes
+
+For re-entry runs, album tracks have mean momentum 5.853 and singles have mean momentum 4.814. The descriptive Album Comeback Advantage Index is +21.592%. Clean and explicit re-entry content show small differences, but the album-explicit subgroup contains only five runs.
+
+Duration bands show mean row-level ranks from 25.268 to 27.239 for records between 2.5 and 5.0 minutes, while records of at least five minutes have a mean rank of 39.848. The five-minute subgroup is limited and not statistically generalizable.
+
+## 21.5 Fandom Intensity Proxy
+
+The Fandom Intensity Proxy is a weighted min-max index based on re-entry frequency, supported popularity sharpness and rank recovery speed. "Our Blues, Our Life" ranks first with a score of 41.132, followed by "Ditto" with 38.778 and "Somebody" with 35.479.
+
+This ordering is a chart-behavior ranking, not a ranking of actual fandom size or fan activity.
+
+# 22. Interpretation and Discussion
+
+The repeated-run structure demonstrates that some normalized songs return to the Top 50 many times within the synthetic dataset. Re-entry frequency is a clear descriptive indicator of repeated chart reactivation, but it does not establish causation or identify the source of renewed demand.
+
+Momentum and retention differ across initial-entry and re-entry runs. Initial entries tend to have longer post-peak observed retention, while re-entry runs show more frequent short comeback sequences. These differences are not adjusted for chart timing or run length and should not be interpreted as causal comeback effects.
+
+Album tracks have a higher mean re-entry momentum in this descriptive dataset. The finding may reflect synthetic content distributions, unequal run counts or repeated song representations rather than a release-strategy advantage.
+
+# 23. Business and Strategic Implications
+
+For a chart analytics use case, the project supports three practical applications:
+
+1. Use re-entry sequences to identify repeat chart-reactivation candidates.
+2. Use rank recovery and retention as secondary indicators of comeback durability.
+3. Use content comparisons only as exploratory signals requiring richer real-world evidence.
+
+The proxy should remain an internal analytical signal until it is validated against direct engagement, ticket, social or fan-account data.
+
+# 24. Recommendations
+
+1. Preserve normalized song-artist identifiers and observed snapshot status.
+2. Keep missing snapshot dates visible instead of backfilled.
+3. Report rank recovery and popularity support separately.
+4. Use repeated observations and unequal group sizes when interpreting content findings.
+5. Add direct fandom engagement data before labeling a proxy as audience measurement.
+6. Maintain the dashboard synthetic-data disclaimer in every view.
+
+# 25. Limitations
+
+- The dataset is synthetic and is not representative evidence of the real K-pop market.
+- Missing calendar dates prevent exact continuous-retention claims.
+- The data does not measure fans, social activity or promotion events.
+- Popularity support is unavailable or static in many runs.
+- Content comparisons are unadjusted and have unequal subgroup sizes.
+- Rank and popularity can move for reasons not represented in the dataset.
+- Re-entry absence is defined from observed snapshots and may not reflect a true chart exit.
+
+# 26. Conclusion
+
+This project demonstrates a reproducible analytical workflow for synthetic chart re-entry and momentum analysis. It implements cleaning, run detection, momentum calculations, content comparisons, proxy scoring and an interactive dashboard. The verified outputs identify repeated chart returns and descriptive momentum differences without claiming real-world fandom measurement or causal behavior.
+
+# 27. References
+
+No external sources were required for the implementation because the analytical findings are derived directly from the supplied synthetic CSV and project-defined formulas. Future external research should be cited in APA 7th edition when a contextual or methodological claim depends on it.
+
+# 28. Appendices
+
+## Appendix A — Reproducible Deliverables
+
+- Cleaned data: `data/processed/south_korea_top50_cleaned.csv`
+- Chart runs: `outputs/tables/chart_runs.csv`
+- Re-entry summaries: `outputs/tables/song_reentry_summary.csv`
+- Momentum KPIs: `outputs/tables/run_momentum_kpis.csv`
+- Fandom leaderboard: `outputs/tables/fandom_intensity_leaderboard.csv`
+- Dashboard: `app/Home.py`
+- Quality validation: `scripts/validate_milestone7.py`
+
+## Appendix B — Final QA Summary
+
+- 23 automated tests pass.
+- 27,750 cleaned records remain after documented duplicate removal.
+- 555 observed snapshot dates remain complete at 50 entries each.
+- Recomputed chart runs and re-entry events match persisted exports.
+- Research and executive PDFs were generated as working publication copies.
+
 

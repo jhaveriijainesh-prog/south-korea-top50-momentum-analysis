@@ -549,3 +549,64 @@
 - STOP after Milestone 7 verification.
 - Wait for `NEXT MILESTONE`.
 
+## Milestone 8 - Research Paper and Executive Summary Finalization
+
+- **Status:** Completed
+- **Start date:** 2026-12-31
+- **Completion date:** 2026-12-31
+- **Objective:** Consolidate verified analytical findings and finalize research and executive-summary deliverables.
+
+### Tasks
+
+- [x] Consolidate actual analytical results
+- [x] Finalize EDA and methodology
+- [x] Incorporate verified graphs and tables
+- [x] Discuss important findings
+- [x] Write evidence-based recommendations
+- [x] Document synthetic-data limitations
+- [x] Finalize research references and scope
+- [x] Proofread the research paper
+- [x] Finalize the Word and PDF versions
+- [x] Finalize the executive summary
+- [x] Verify both PDFs open and render correctly
+
+### Verified Results
+
+- Research paper Markdown, DOCX and PDF finalized
+- Executive summary Markdown and PDF finalized
+- 878 re-entry events across 231 songs
+- Top proxy score 41.132
+- Album comeback advantage +21.592%
+- Both PDFs begin with valid `%PDF` signatures
+
+### Files Created or Modified
+
+- `reports/research_paper.md`
+- `reports/research_paper.docx`
+- `reports/research_paper.pdf`
+- `reports/research_paper_change_log.md`
+- `reports/executive_summary.md`
+- `reports/executive_summary.pdf`
+- `reports/executive_summary.docx`
+- `scripts/generate_final_reports.py`
+- `tests/test_milestone8_reports.py`
+
+### Tests
+
+- 25 project tests passed.
+- PDF opening and required-content verification passed.
+
+### Research and Git Status
+
+- Both publication PDFs generated and verified for PDF signature.
+- Milestone 8 commit and push status will be recorded after publication.
+
+### Outstanding Issues
+
+- Milestone 9 deployment and HR handover remain.
+
+### Next Milestone
+
+- STOP after Milestone 8 verification.
+- Wait for `NEXT MILESTONE`.
+

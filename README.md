@@ -75,6 +75,14 @@ py scripts/validate_milestone7.py
 
 See `QUALITY_CHECKS.md` for complete setup and validation instructions.
 
+## Final Reports
+
+- `reports/research_paper.md`
+- `reports/research_paper.docx`
+- `reports/research_paper.pdf`
+- `reports/executive_summary.md`
+- `reports/executive_summary.pdf`
+
 ## Milestone Tracking
 
 See `PROJECT_PROGRESS.md` and `CHANGELOG.md`.
