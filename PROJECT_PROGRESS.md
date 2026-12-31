@@ -469,7 +469,8 @@
 - Research paper updated with dashboard modules, filters and verification.
 - Word and PDF exports regenerated and verified.
 - PDF signature verified as a valid `%PDF` file.
-- Milestone 6 commit and push status will be recorded after publication.
+- Milestone 6 commit: `a08353e`.
+- GitHub push verified on `main`.
 
 ### Outstanding Issues
 
